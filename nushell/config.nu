@@ -1,6 +1,6 @@
 use std *
 
-plugin use query
+#plugin use query
 
 use scripts/chech_g3sb_log.nu *
 
@@ -18,8 +18,8 @@ $env.config = {
         external: {
             enable: true
             max_results: 100
-            completer: {|spans|
-                carapace $spans.0 nushell ...$spans | from json
+            completer: {|place|
+                carapace $place.0 nushell ...$place | from json
             }
         }
     }

@@ -4,3 +4,5 @@ macos-option-as-alt = true
 background-blur-radius = 20
 mouse-hide-while-typing = true
 window-decoration = true
+
+env = XDG_CONFIG_HOME=/Users/minhnguyen/.config

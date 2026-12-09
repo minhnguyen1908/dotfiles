@@ -31,3 +31,5 @@ try {
 } catch {
     print "Warning: secrets.nu not found"
 }
+
+$env.PATH = ($env.PATH | split row (char esep) | prepend ($nu.home-dir | path join '.local/bin') | uniq)
