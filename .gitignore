@@ -21,3 +21,6 @@ history.txt
 
 # Ignore secret files
 /nushell/secrets.nu
+
+# Ignore tmux plugins directory and let TPM manage plugins
+/tmux/plugins/
